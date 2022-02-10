@@ -1,3 +1,4 @@
+
 ## login options
 normal:
 ```python
@@ -26,3 +27,30 @@ if  loginUtil.secure.b64.login(UsernameList, passwordlist, input("username: "), 
     print('correct')
 else: print('wrong')
 ```
+
+## encrypting / hashing
+### sha256:
+hash one string:
+```python
+import loginUtil
+loginUtil.secure.sha256.hash("whatever you want to hash")
+```
+hash an array of strings:
+```python
+import loginUtil
+array = ['whatever', 'you', 'want to', 'hash']
+loginUtil.secure.sha256.hash(array)
+```
+### base64:
+hash one string:
+```python
+import loginUtil
+loginUtil.secure.base64.encrypt("whatever you want to encrypt")
+```
+hash an array of strings:
+```python
+import loginUtil
+array = ['whatever', 'you', 'want to', 'hash']
+loginUtil.secure.base64.encodeArray(array)
+```
+
