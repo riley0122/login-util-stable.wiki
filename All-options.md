@@ -1,4 +1,4 @@
-## here are all the options in login util
+## login options
 normal:
 ```python
 import  loginUtil
