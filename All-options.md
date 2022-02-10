@@ -42,15 +42,15 @@ array = ['whatever', 'you', 'want to', 'hash']
 loginUtil.secure.sha256.hash(array)
 ```
 ### base64:
-hash one string:
+encrypt one string:
 ```python
 import loginUtil
 loginUtil.secure.base64.encrypt("whatever you want to encrypt")
 ```
-hash an array of strings:
+encode an array of strings:
 ```python
 import loginUtil
-array = ['whatever', 'you', 'want to', 'hash']
+array = ['whatever', 'you', 'want to', 'encode']
 loginUtil.secure.base64.encodeArray(array)
 ```
 
