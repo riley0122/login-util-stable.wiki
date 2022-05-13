@@ -39,7 +39,7 @@ hash an array of strings:
 ```python
 import loginUtil
 array = ['whatever', 'you', 'want to', 'hash']
-loginUtil.secure.sha256.hash(array)
+loginUtil.secure.sha256.hasharray(array)
 ```
 ### base64:
 encrypt one string:
